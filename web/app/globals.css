@@ -1,0 +1,3 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+input,select{@apply border rounded p-2 text-black;}
+button{@apply bg-blue-700 text-white rounded px-4 py-2;}
